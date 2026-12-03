@@ -1,6 +1,9 @@
-# Getting started
+---
+layout: default
+title: Getting started
+nav_order: 1
+---
 
-## What is the Ocean Data Platform
 
 The Ocean Data Platform is a collaborative workspace for ocean data. You can upload or import files, turn them into queryable tables, build processing workflows, explore results on a map or charts, and share your work with others.
 

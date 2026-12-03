@@ -1,6 +1,9 @@
-# Understanding workflows
+---
+layout: default
+title: Understanding workflows
+nav_order: 3
+---
 
-## The workflow canvas
 
 A **workflow** is a graph of connected nodes saved on a folder. Each node represents one step in a data pipeline: importing data, transforming it, or exporting the result. Nodes are connected by edges that pass data from one step to the next.
 

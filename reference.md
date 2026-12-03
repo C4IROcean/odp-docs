@@ -1,6 +1,9 @@
-# Reference
+---
+layout: default
+title: Reference
+nav_order: 7
+---
 
-## Supported file formats
 
 | Format | Upload | Export |
 |---|---|---|

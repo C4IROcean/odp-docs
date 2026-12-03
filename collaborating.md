@@ -1,6 +1,9 @@
-# Collaborating
+---
+layout: default
+title: Collaborating
+nav_order: 4
+---
 
-## Sharing folders
 
 Folders are the unit of sharing. To share a folder, open its settings and add a user or group as a member. You can grant read or edit access.
 

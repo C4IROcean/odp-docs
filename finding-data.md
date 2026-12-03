@@ -1,6 +1,9 @@
-# Finding and understanding data
+---
+layout: default
+title: Finding and understanding data
+nav_order: 2
+---
 
-## Browsing the catalogue
 
 The left-hand panel is your main navigation. It is divided into five sections:
 

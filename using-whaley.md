@@ -1,6 +1,9 @@
-# Using Whaley
+---
+layout: default
+title: Using Whaley
+nav_order: 5
+---
 
-Whaley is the platform's AI assistant. It can answer questions about your data and take actions on your behalf in the workflow canvas.
 
 Whaley works in the context of your current session. It can see the data you have open, so you do not need to describe it from scratch.
 

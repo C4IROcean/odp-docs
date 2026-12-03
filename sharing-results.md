@@ -1,6 +1,9 @@
-# Sharing results
+---
+layout: default
+title: Sharing results
+nav_order: 6
+---
 
-## Embedding maps and charts
 
 Coming soon.
 
