@@ -1,4 +1,5 @@
 ---
+layout: default
 title: Ocean Data Platform
 nav_exclude: true
 ---
@@ -7,4 +8,4 @@ nav_exclude: true
 
 Documentation for the Ocean Data Platform.
 
-[Get started](getting-started){: .btn .btn-primary }
+[Get started]({{ '/getting-started/' | relative_url }}){: .btn .btn-primary }
